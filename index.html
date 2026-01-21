@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Política de Privacidad — Cuarto Acto</title>
+  <meta name="description" content="Política de Privacidad de la aplicación Cuarto Acto (fase beta)." />
+  <style>
+    :root{
+      --bg:#0f0a0a;
+      --card:#1b0505;
+      --text:#f2f2f2;
+      --muted:#cfcfcf;
+      --accent:#f7e2a0;
+      --border:rgba(247,226,160,.35);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: radial-gradient(1200px 800px at 20% 0%, rgba(247,226,160,.10), transparent 50%),
+                  radial-gradient(1200px 800px at 80% 100%, rgba(247,226,160,.08), transparent 50%),
+                  var(--bg);
+      color:var(--text);
+      line-height:1.6;
+    }
+    header{
+      padding:32px 16px 12px;
+      text-align:center;
+    }
+    header h1{
+      margin:0;
+      font-size:28px;
+      letter-spacing:.2px;
+      color:var(--accent);
+    }
+    header p{
+      margin:8px 0 0;
+      color:var(--muted);
+      font-size:14px;
+    }
+    main{
+      max-width:900px;
+      margin:0 auto;
+      padding:16px;
+    }
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,.03), transparent 40%), var(--card);
+      border:1px solid var(--border);
+      border-radius:16px;
+      padding:22px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.35);
+    }
+    h2{
+      margin:20px 0 8px;
+      font-size:18px;
+      color:var(--accent);
+    }
+    ul{
+      margin:8px 0 0 18px;
+      padding:0;
+    }
+    li{margin:6px 0}
+    a{
+      color:var(--accent);
+      text-decoration:none;
+    }
+    a:hover{text-decoration:underline}
+    footer{
+      max-width:900px;
+      margin:0 auto;
+      padding:14px 16px 28px;
+      color:var(--muted);
+      font-size:12px;
+      text-align:center;
+    }
+    .badge{
+      display:inline-block;
+      font-size:12px;
+      padding:4px 10px;
+      border-radius:999px;
+      border:1px solid var(--border);
+      color:var(--muted);
+      margin-top:10px;
+    }
+    .hr{
+      height:1px;
+      background: rgba(247,226,160,.22);
+      margin:18px 0 6px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Política de Privacidad — Cuarto Acto</h1>
+    <p>Cuarto Acto es una aplicación en fase beta diseñada para uso recreativo.</p>
+    <div class="badge">Última actualización: <span id="fecha"></span></div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Datos recopilados</h2>
+      <ul>
+        <li>La aplicación puede almacenar datos localmente en el dispositivo, como perfiles de jugadores, configuraciones y estadísticas de juego.</li>
+        <li>Si el usuario envía un reporte, este puede incluir información técnica básica de la app (versión, dispositivo) y el contenido del mensaje.</li>
+      </ul>
+
+      <div class="hr"></div>
+
+      <h2>Uso de la información</h2>
+      <ul>
+        <li>Los datos se utilizan únicamente para mejorar la aplicación durante la fase beta.</li>
+        <li>No se comparten datos con terceros.</li>
+      </ul>
+
+      <div class="hr"></div>
+
+      <h2>Almacenamiento</h2>
+      <ul>
+        <li>La información se almacena localmente en el dispositivo o es enviada voluntariamente por el usuario a través del sistema de reportes.</li>
+      </ul>
+
+      <div class="hr"></div>
+
+      <h2>Contacto</h2>
+      <p>
+        Para cualquier consulta relacionada con la privacidad, puedes escribir a:
+        <a href="mailto:cuartoacto.contacto@gmail.com">cuartoacto.contacto@gmail.com</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="anio"></span> Cuarto Acto — Política de Privacidad (Beta).
+  </footer>
+
+  <script>
+    // Fecha automática (solo visual)
+    const hoy = new Date();
+    const opciones = { year: 'numeric', month: '2-digit', day: '2-digit' };
+    document.getElementById('fecha').textContent = hoy.toLocaleDateString('es-CL', opciones);
+    document.getElementById('anio').textContent = hoy.getFullYear();
+  </script>
+</body>
+</html>
